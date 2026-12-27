@@ -1,0 +1,141 @@
+.dp-ticket {
+  display: grid;
+  gap: 14px;
+  margin-top: 22px;
+}
+.dp-ticket h3 {
+  margin: 8px 0 0;
+}
+.dp-ticket .dp-amount {
+  margin: 0;
+}
+.dp-note button {
+  margin: 8px 0;
+}
+.dp {
+  max-width: 1110px;
+}
+.dp-nav,
+.dp-identity,
+.dp-amount {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.dp-nav {
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  font-size: 14px;
+}
+.dp .mk-seal {
+  width: clamp(46px, 6.5vw, 76px);
+  height: auto;
+  flex: none;
+}
+.dp .mk-top h1 {
+  font-size: clamp(34px, 5vw, 68px);
+}
+.dp-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 6vw, 95px);
+  margin-top: 38px;
+}
+.dp-grid > section {
+  min-width: 0;
+}
+.dp p,
+.pair-input small {
+  display: block;
+  font-size: 15px;
+  color: var(--muted);
+  margin: 12px 0 18px;
+  line-height: 1.55;
+}
+.dp .mk-rows {
+  margin: 22px 0;
+}
+.dp .mk-rows div {
+  align-items: baseline;
+}
+.dp .mk-rows dd {
+  max-width: 63%;
+  text-align: right;
+}
+.dp label,
+.pair-input label {
+  display: grid;
+  gap: 8px;
+  font-weight: 550;
+}
+.dp input {
+  font: 500 23px var(--mono);
+  width: 100%;
+  min-width: 0;
+}
+.dp-amount {
+  margin-top: 10px;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.dp-amount button {
+  font-size: 13px;
+  min-height: 38px;
+  padding: 6px 13px;
+}
+.dp-amount button[aria-pressed='true'] {
+  color: var(--paper);
+  background: var(--ink);
+}
+.dp-note {
+  padding: 18px 22px;
+  background: var(--panel);
+  border-left: 3px solid var(--accent);
+}
+.dp-note p:last-child {
+  margin-bottom: 0;
+}
+.dp h3 {
+  margin-top: 30px;
+}
+.dp code {
+  overflow-wrap: anywhere;
+  font-size: 12px;
+}
+.dp [role='alert'] {
+  color: var(--error);
+}
+.pair-input {
+  min-width: 0;
+}
+.pair-input input {
+  width: 100%;
+  min-width: 0;
+}
+.pair-input small {
+  font-size: 13px;
+}
+@media (max-width: 820px) {
+  .dp-grid {
+    grid-template-columns: 1fr;
+  }
+  .dp .mk-rows div {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .dp .mk-rows dd {
+    max-width: 100%;
+  }
+  .dp .mk-rows dt {
+    margin-right: auto;
+  }
+  .dp-identity {
+    min-width: 0;
+  }
+  .dp h2 {
+    font-size: 34px;
+  }
+  .dp-grid {
+    margin-top: 24px;
+  }
+}

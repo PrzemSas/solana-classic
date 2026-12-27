@@ -1,0 +1,217 @@
+.guide {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 220px minmax(0, 740px);
+  gap: clamp(36px, 8vw, 125px);
+  align-items: start;
+}
+.guide article {
+  min-width: 0;
+}
+#validators h2 {
+  margin-top: 10px;
+}
+.kit-links,
+.kit-code > div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px 20px;
+  font-size: 14px;
+}
+.kit-links {
+  margin: 22px 0 32px;
+}
+.kit-code {
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 14px 0;
+}
+.kit-code > div {
+  justify-content: space-between;
+  padding: 6px 14px;
+}
+.kit-code button.text {
+  min-height: 34px;
+}
+.guide .kit-code pre {
+  margin: 0;
+  border-radius: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+.kit-extra {
+  margin: 22px 0;
+  border-block: 1px solid var(--edge);
+  padding: 15px 0;
+}
+.kit-extra summary {
+  cursor: pointer;
+  font-weight: 550;
+}
+.guide nav {
+  position: sticky;
+  top: 32px;
+  display: grid;
+  border-top: 3px double var(--ink);
+  padding-top: 15px;
+}
+.guide nav strong {
+  font: normal 27px var(--title);
+  letter-spacing: -0.04em;
+  margin-bottom: 16px;
+}
+.guide nav a {
+  font-size: 15px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--edge);
+  text-decoration: none;
+}
+.guide nav a:hover {
+  text-decoration: underline;
+}
+.guide section {
+  scroll-margin-top: 26px;
+  padding-bottom: 38px;
+}
+.guide section + section {
+  border-top: 1px solid var(--edge);
+  padding-top: 32px;
+}
+.guide small {
+  font: 500 12px var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.guide h1 {
+  font: normal clamp(48px, 6vw, 84px)/1 var(--title);
+  letter-spacing: -0.055em;
+  margin: 14px 0 20px;
+}
+.guide h2 {
+  font: normal clamp(34px, 4vw, 50px)/1.07 var(--title);
+  letter-spacing: -0.04em;
+}
+.guide h3 {
+  font: 550 18px Geist;
+  margin-top: 25px;
+}
+.guide p,
+.guide li {
+  line-height: 1.7;
+  margin: 16px 0;
+}
+.guide p:last-child {
+  margin-bottom: 0;
+}
+.guide .intro {
+  font-size: 19px;
+}
+.guide ol {
+  padding-left: 28px;
+  margin: 28px 0;
+}
+.guide li {
+  padding-left: 8px;
+}
+.guide li::marker {
+  font: 500 14px var(--mono);
+  color: var(--accent);
+}
+.guide aside {
+  padding: 18px 22px;
+  background: var(--panel);
+  border-left: 3px solid var(--accent);
+  font-size: 15px;
+}
+.guide-id {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--edge);
+  font-size: 14px;
+}
+.guide-id code {
+  grid-column: 1/-1;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.guide pre {
+  padding: 16px;
+  background: var(--ink);
+  color: var(--paper);
+  font: 13px/1.85 var(--mono);
+  overflow: auto;
+  border-radius: 5px;
+}
+@media (max-width: 810px) {
+  .guide {
+    display: block;
+  }
+  .guide nav {
+    position: static;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 17px;
+    padding: 0 0 20px;
+    border: 0;
+  }
+  .guide nav strong {
+    width: 100%;
+    margin: 0;
+  }
+  .guide nav a {
+    padding: 6px 0;
+    font-size: 14px;
+  }
+  .guide .intro {
+    font-size: 17px;
+  }
+  .inner:has(.guide) {
+    padding-top: 25px;
+  }
+  .guide dl > div {
+    display: block;
+  }
+  .guide dt {
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  .guide h1 {
+    font-size: 45px;
+  }
+}
+#rpc h2 {margin-top:10px}
+#rpc .kit-code > div {overflow-wrap:anywhere;gap:4px 15px}
+#rpc .kit-extra pre {max-height:420px;overflow:auto;margin-top:16px}
+#rpc .rpc-methods {font:13px/1.55 var(--mono);padding-left:18px}
+#rpc .rpc-methods li {margin:9px 0}
+#rpc {overflow-wrap:anywhere}
+
+.guide :is(#operator-intake, #replay-trial) {
+  border-block: 1px solid var(--edge);
+  padding: 22px 0;
+  overflow-wrap: anywhere;
+}
+:is(#operator-intake, #replay-trial) h3 {
+  margin: 0;
+  font: normal clamp(26px, 3vw, 34px)/1.1 var(--title);
+  letter-spacing: -0.025em;
+}
+:is(#operator-intake, #replay-trial) .kit-links {
+  margin: 16px 0 4px;
+}
+:is(#operator-intake, #replay-trial) .guide-id {
+  align-items: center;
+}
+:is(#operator-intake, #replay-trial) .kit-extra {
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+.guide #replay-trial { border-top: 0; scroll-margin-top: 92px; }

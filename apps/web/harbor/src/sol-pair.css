@@ -1,0 +1,28 @@
+.sol-preview {
+  padding-block: clamp(28px, 6vw, 74px);
+}
+.sol-preview .dp-amount {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+.sol-preview strong + .dp-amount,
+.sol-preview label + .dp-amount {
+  margin-top: 14px;
+}
+.sol-preview .dp-amount button {
+  min-height: 44px;
+  transition: none;
+}
+.sol-preview .mk-rows dd {
+  font-variant-numeric: tabular-nums;
+}
+.sol-preview .mk-top small {
+  font-size: 14px;
+}
+@media (max-width: 480px) {
+  .sol-preview [aria-label='Sample action'] {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

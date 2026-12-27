@@ -1,0 +1,16 @@
+{
+  "network": "Solana Classic mainnet",
+  "genesis": "DnysGa3U88dFuyTKMS9JzoP1sWRpJATw5GvcBYunrGPd",
+  "genesisBinSha256": "be13adccaad86808d630fad3c215a25ffdc485bf7aa6c7beaa7a80f2751727f4",
+  "slotZeroBankHash": "ECtBtLGR1ZfAEL8dZk6AfhSwE7Tvzz8bCLQf5wuy6VQM",
+  "shredVersion": 8367,
+  "validatorIdentity": "BCdCfh835jsddx5Zp9VGcJm6dSZjyVZYegbKsjtQaDFx",
+  "voteAccount": "3YFnEkAGFSNvVEx3PiH1GFoe136SCwayKrieEXFChwHe",
+  "agave": "3.0.14",
+  "sourceRevision": "f516a892",
+  "featureSet": 3604001754,
+  "linuxReleaseSha256": "65614325423316a48f57f1ceeaa91ca78f4516e165e305b38c01873cf8c6b8b4",
+  "admission": "recruiting",
+  "entrypoint": null,
+  "votingOpen": false
+}

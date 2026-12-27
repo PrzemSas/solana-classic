@@ -1,0 +1,25 @@
+node_modules/
+dist/
+target/
+.env
+.env.*
+*.log
+.DS_Store
+.vercel/
+apps/web/harbor/public/monument.png
+apps/web/harbor/release/api/solc-swap.js
+
+# Local key material and operator artifacts
+*.pem
+*.key
+*.p12
+*.pfx
+*.keypair
+*keypair.json
+id*.json
+*.zip
+*.tar*
+*.snapshot
+__pycache__/
+*.py[cod]
+.venv/

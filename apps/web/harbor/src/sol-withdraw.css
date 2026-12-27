@@ -1,0 +1,66 @@
+.bridge-sol-page .sol-direct .sol-direction {
+  padding-bottom: 16px;
+  margin: 0;
+  border-bottom: 1px solid var(--edge);
+}
+.bridge-sol-page .sol-direct #bridge-sol {
+  padding-top: 18px;
+}
+.bridge-sol-page .sol-direct.bridge-ticket > button {
+  margin-top: 0;
+}
+.bridge-sol-page .sol-direct .sol-withdraw-amount {
+  min-width: 0;
+}
+.bridge-sol-page .sol-direct .sol-withdraw-amount input[type=text] {
+  padding: 13px;
+  font: 500 clamp(22px, 3vw, 32px)/1.2 Geist, sans-serif;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.035em;
+}
+.bridge-sol-page .sol-direct #withdraw-limit {
+  display: block;
+  margin: 8px 0 4px;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+.bridge-sol-page .sol-direct .sc-funds:empty {
+  display: none;
+}
+.bridge-sol-page .sol-direct .sc-balances {
+  margin-top: 24px;
+}
+.bridge-sol-page .sol-direct .mk-rows {
+  margin: 12px 0;
+  padding-top: 8px;
+  border-top: 1px solid var(--edge);
+}
+.bridge-sol-page .sol-direct .mk-rows div {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px 14px;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 5px 0;
+  font-size: 14px;
+}
+.bridge-sol-page .sol-direct .mk-rows dd {
+  margin-left: auto;
+  max-width: 100%;
+}
+.bridge-sol-page .sol-direct .mk-rows dt {
+  color: var(--muted);
+}
+.bridge-sol-page .sol-direct .dp-amount {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+.bridge-sol-page .sol-direct .dp-amount button {
+  min-height: 46px;
+  font-size: 15px;
+}
+@media (max-width: 390px) {
+  .bridge-sol-page .sol-direct .dp-amount {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

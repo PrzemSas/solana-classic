@@ -1,0 +1,134 @@
+.sol-pair fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  gap: 16px;
+}
+.sol-pair details summary {
+  font-weight: 550;
+  cursor: pointer;
+  font-size: 14px;
+}
+.sol-pair details label {
+  margin-top: 16px;
+  font-size: 14px;
+}
+.sol-pair .sol-confirm {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: 1.5;
+}
+.sol-pair .sol-confirm input {
+  width: 20px;
+  height: 20px;
+  flex: none;
+  margin: 2px 0;
+}
+.sol-pair .mk-rows dd {
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.sol-pair .dp-ticket,
+.sol-pair .dp-note h2 {
+  margin-top: 0;
+}
+.sol-pair .dp-amount button {
+  min-height: 44px;
+}
+.sol-pair p,
+.sol-pair .dp-ticket {
+  overflow-wrap: anywhere;
+}
+.sol-pair .pair-transfer p,
+.sol-pair .dp-ticket p,
+.sol-pair .pair-quote {
+  margin-block: 0;
+}
+.sol-pair .pair-transfer {
+  margin-block: 0 20px;
+}
+.sol-pair .pair-quote {
+  background: var(--panel);
+  padding: 10px 16px;
+}
+.sol-pair .pair-quote dd {
+  font-weight: 550;
+}
+.sol-pair .pair-overview .dp-amount button {
+  flex: 1;
+}
+
+.sol-pair .pair-title {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.sol-pair .pair-lp {
+  position: relative;
+  display: inline-flex;
+}
+.sol-pair .pair-lp button {
+  width: 42px;
+  min-height: 42px;
+  padding: 0;
+  border: 0;
+  color: var(--muted);
+}
+.sol-pair .pair-lp span {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(225px, 64vw);
+  z-index: 2;
+  padding: 10px 14px;
+  border: 1px solid var(--edge);
+  border-radius: 7px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.5;
+  box-shadow: 0 4px 15px #112f271c;
+}
+
+.sol-pair .pair-shortcuts { display: flex; gap: 9px; flex-wrap: wrap; }
+.sol-pair .pair-shortcuts a { min-height: 46px; padding: 8px 20px; }
+.sol-pair :is(#swap,#bridge-sol) { scroll-margin-top: 16px; }
+.sol-pair .sc-bridge { padding-bottom: 18px; margin-bottom: 20px; border-bottom: 1px solid var(--edge); }
+.sol-pair .sc-bridge button { margin: 8px 8px 0 0; font-size: 14px; min-height: 42px; }
+.sol-pair .sc-bridge p { margin: 8px 0; line-height: 1.5; }
+
+.sol-pair .sc-swap > #bridge-sol { scroll-margin-top: 76px; }
+.sol-pair .pair-unavailable { padding: 12px; background: var(--panel); border-radius: 6px; }
+.sol-pair .sc-swap .sc-actions button,
+.sol-pair .sc-swap .ps-slip button {
+  min-height: 44px;
+  min-width: 48px;
+  font-size: 14px;
+  border: 1px solid #879c90;
+}
+.sol-pair .sc-swap .sc-actions button[aria-pressed='true'],
+.sol-pair .sc-swap .ps-slip button[aria-pressed='true'] {
+  color: var(--paper);
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+.sol-pair:has([data-transfer='true']) .pair-shortcuts a[href='#swap']:not(:hover) {
+  background: transparent;
+  color: var(--ink);
+  border-color: #879c90;
+}
+.sol-pair:has([data-transfer='true']) .pair-shortcuts a[href='#bridge-sol']:not(:hover) {
+  color: var(--paper);
+  background: var(--ink);
+  border-color: var(--ink);
+}
+.sol-pair .sc-funds { color: var(--ink); font-size: 14px; font-variant-numeric: tabular-nums; }
+.sol-pair .sc-funds > div { display:flex; justify-content:space-between; gap:8px; align-items:center; overflow-wrap:anywhere; }
+.sol-pair .sc-funds p { margin: 5px 0; padding: 11px 14px; background: var(--panel); border-radius: 7px; line-height: 1.45; }
+.sol-pair .sc-funds .text { min-height: 40px; padding: 5px; font-size: 14px; }
+.sol-pair .sc-swap a.primary { text-align:center; min-height:46px; justify-content:center; }

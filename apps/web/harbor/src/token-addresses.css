@@ -1,0 +1,32 @@
+.token-addresses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 32px;
+  margin: 0 0 17px;
+  max-width: 100%;
+  min-width: 0;
+}
+.token-addresses small {flex-basis:100%;font-size:12px;color:var(--muted);line-height:1.45}
+.token-contract {
+  min-width:0;
+  max-width:100%;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  column-gap:12px;
+  align-items:center;
+  line-height:1.45;
+  font-size:13px;
+  color:var(--muted);
+}
+.token-contract button.text {font-size:12px;padding:3px 0;min-height:24px;color:var(--accent);justify-self:end}
+.token-contract a {color:var(--ink);grid-column:1/-1;min-width:0;overflow-wrap:anywhere;line-height:1.4;text-decoration:none}
+.token-contract a:hover {text-decoration:underline}
+.token-contract a code {user-select:all;display:inline;font:12px var(--mono);overflow-wrap:anywhere;word-break:break-all;padding:0;background:transparent}
+.mk-ticket .token-addresses {margin-block:8px 12px}
+.mk-ticket .token-contract {width:100%;min-width:0}
+.sc-balances .token-contract {margin-top:14px}
+@media(max-width:720px) {
+  .token-addresses {gap:6px}
+  .token-contract {width:100%}
+  .token-contract a code {font-size:clamp(10px,2.95vw,12px)}
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.env*
+*.pem
+*.key
+*.log
+*.tar*
+*.zip
+*.json
+!examples/*.json
+!v1/network.json

@@ -1,0 +1,99 @@
+.header .bar .grouped-nav {
+  width: min(555px, 100%);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  overscroll-behavior: contain;
+}
+.grouped-nav section h2,
+.grouped-nav details summary {
+  padding: 10px;
+  font: 600 14px/1.4 system-ui, sans-serif;
+  color: var(--ink);
+  letter-spacing: normal;
+}
+.grouped-nav section h2 {
+  margin: 0;
+  border-bottom: 1px solid var(--edge);
+}
+.header .grouped-nav a {
+  display: flex;
+  align-items: center;
+  min-height: 42px;
+  padding: 7px 10px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+.grouped-nav details {
+  grid-column: 1/-1;
+  border-top: 1px solid var(--edge);
+}
+.grouped-nav summary {
+  cursor: pointer;
+}
+.grouped-nav details > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.header .grouped-nav :is(a, summary):focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: -2px;
+}
+.wallet-trigger .wallet-network {
+  display: none;
+}
+.hero .actions .all-markets {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  min-height: 40px;
+  text-decoration: none;
+}
+.hero .actions .all-markets:hover {
+  text-decoration: underline;
+}
+@media (min-width: 961px) and (max-width: 1250px) {
+  .header .bar { gap: 1.7vw; }
+}
+@media (max-width: 590px) {
+  .header .bar .grouped-nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 10px;
+    gap: 6px;
+  }
+  .grouped-nav section:last-of-type,
+  .grouped-nav section:last-of-type h2 { grid-column: 1/-1; }
+  .grouped-nav section:last-of-type,
+  .grouped-nav details > div {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 6px;
+  }
+  .header .grouped-nav a { padding-inline: 5px; min-height: 44px; }
+  .grouped-nav section h2 { padding-inline: 5px; }
+}
+@media (max-width: 530px) {
+  .wallet-trigger .wallet-network {
+    display: block;
+    font-size: 10px;
+    line-height: 1.1;
+    color: #c8e5d6;
+  }
+}
+@media (max-width: 360px) {
+  .header .grouped-nav a { font-size: 13px; }
+}
+@media (max-width: 430px) {
+  .solc-strip .solc-row .solc-name {
+    grid-column: 1/-1;
+    flex-direction: row;
+    gap: 8px;
+    align-items: center;
+  }
+  .solc-strip .solc-row .solc-actions {
+    grid-column: 1/-1;
+    margin-left: 0;
+    gap: 0 14px;
+  }
+  .solc-strip .solc-row { padding-bottom: 0; }
+}

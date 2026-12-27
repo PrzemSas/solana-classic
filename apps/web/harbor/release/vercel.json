@@ -1,0 +1,79 @@
+{
+  "version": 2,
+  "framework": null,
+  "outputDirectory": "public",
+  "functions": {
+    "api/listings.js": {
+      "maxDuration": 20
+    },
+    "api/arbitrage.js": {
+      "maxDuration": 20
+    },
+    "api/sol-pair.js": {
+      "maxDuration": 25
+    },
+    "api/bridge.js": {
+      "maxDuration": 25
+    },
+    "api/network.js": {
+      "maxDuration": 25
+    },
+    "api/classic-rpc.js": {
+      "maxDuration": 20
+    }
+  },
+  "routes": [
+    {
+      "src": "/(.*)",
+      "headers": {
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "no-referrer",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Content-Security-Policy": "default-src 'self'; connect-src 'self'; img-src 'self' https://solanaclassic.io/coin-images/ data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
+      },
+      "continue": true
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "^/rpc/?$",
+      "dest": "/api/classic-rpc"
+    },
+    {
+      "src": "^/first/?$",
+      "dest": "/first.html"
+    },
+    {
+      "src": "^/pump/?$",
+      "status": 307,
+      "headers": {
+        "Location": "/launchpad?venue=pump"
+      }
+    },
+    {
+      "src": "^/api/sol-pair/(state|review|unsigned|submit|status)$",
+      "dest": "/api/sol-pair?path=$1"
+    },
+    {
+      "src": "^/api/markets/(.*)$",
+      "dest": "/api/bridge?path=markets/$1"
+    },
+    {
+      "src": "^/api/bridge/(.*)$",
+      "dest": "/api/bridge?path=$1"
+    },
+    {
+      "src": "^/_network/(api/.*)$",
+      "dest": "/api/network?path=$1"
+    },
+    {
+      "src": "^/(uploaded-assets/assets/[a-f0-9]{64}/(?:image[.]png|metadata[.]json))$",
+      "dest": "/api/network?path=$1"
+    },
+    {
+      "src": "^/(?:wallet|docs|devnet/(?:network|wallet|explorer(?:/(?:tx|address)/[^/]+)?)|playground|gallery|network|token|bridge|arbitrage|list|markets|launchpad|amm|about|developers|builders|roadmap|whitepaper|collectors(?:/[^/]+)?|explorer(?:/(?:tx|address)/[^/]+)?)/?$",
+      "dest": "/index.html"
+    }
+  ]
+}

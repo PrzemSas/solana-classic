@@ -1,0 +1,37 @@
+{
+  "name": "solana-classic",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "packageManager": "pnpm@10.34.7",
+  "scripts": {
+    "assets": "node scripts/assets.mjs",
+    "dev": "npm run assets && cd apps/web/harbor && node ../node_modules/vite/bin/vite.js",
+    "typecheck": "tsc --noEmit -p apps/web/harbor/tsconfig.json",
+    "test": "cd apps/web/harbor && node --import tsx --test *.test.ts *.test.mjs",
+    "build:api": "node scripts/build-api.mjs",
+    "build": "npm run assets && npm run build:api && cd apps/web/harbor && node ../node_modules/vite/bin/vite.js build",
+    "preview": "cd apps/web/harbor && node ../node_modules/vite/bin/vite.js preview"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "tsx": "4.23.15",
+    "vitest": "5.0.4",
+    "@playwright/test": "1.64.0",
+    "@types/node": "24.19.2",
+    "eslint": "10.12.0",
+    "@eslint/js": "10.0.1",
+    "typescript-eslint": "8.71.2",
+    "globals": "17.13.0",
+    "esbuild": "0.28.2"
+  },
+  "dependencies": {
+    "@solana-classic/config": "workspace:*",
+    "@solana-classic/chain": "workspace:*",
+    "fastestsmallesttextencoderdecoder": "1.0.22",
+    "@solana/web3.js": "1.99.0"
+  }
+}

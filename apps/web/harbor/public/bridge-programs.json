@@ -1,0 +1,73 @@
+{
+  "solana": {
+    "genesis": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+    "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+    "escrowProgram": "ER7JZoX3nuP72N5UUxz9ngnvzBkhgAcBEzY2TJZx89zh",
+    "configuration": "HCdbsiFtA5ebqB1eDarEw9uvub9S3k4gjhCNeZtVTsLN",
+    "deploySignature": "5VqVhyFHxNWsFv67dwk1BstPJJuymCvY9rq8q4CYFdvQttcYfuCnvmsLATumgpZZALsifhxrv3YQsHEHmpTJwnUW",
+    "initializeSignature": "BXVKcf3WhymbD2DbD93ZRp2RqYU9MDttB45YphEor1d9ozyd9kCXMAS1qXi3Es6aHfNJa8n6iu39jqdbdTUi5Ev",
+    "programSha256": "1271ddcd17d2bbc0a1114f69fd4207c4ae16bdb382a281d9cbbb19d88dd4541f",
+    "decimals": 6
+  },
+  "classic": {
+    "genesis": "DnysGa3U88dFuyTKMS9JzoP1sWRpJATw5GvcBYunrGPd",
+    "slotZeroBankHash": "ECtBtLGR1ZfAEL8dZk6AfhSwE7Tvzz8bCLQf5wuy6VQM",
+    "bridgeProgram": "8hdupv9KSkH1kLLeaUGPRMVrANnva9BGHY7RBxU4pPg7",
+    "bridgeSha256": "3319ef25a686ae294397baa964d505d6ca0604a5ab26794b3219d328996c3860",
+    "launchpadAmmProgram": "AyVL1XpBv29f3PEdH5cLitbQhtZBiUorqNyvUsXNGQ2A",
+    "launchpadAmmSha256": "162a92cfab309ff2cb1e535ff01ca405b32e7b37a6bf137df840737d6557dfff",
+    "decimals": 9,
+    "configuration": "9YjgincAHSt3HASYSZsTbfvVaFgCz94HsFiMdPef1tQj",
+    "marketConfiguration": "6vLsEwPL6o9c9S9XGGzwJTK4hSQAZPuQCCEmBfnfj1Ty",
+    "initializeSignature": "2ZYGU55vmbiyioq94WQoC8KiHDBZDMkrTirxmTsGV72xrkaBELjCCVD7QFmCtDsy7qhQbvCHNnpQvh3riZWPR6Ra",
+    "initializeSlot": 422
+  },
+  "bridgeId": "8nfaLjomTj1YqqN8cx7uuxWZG8bC8mwiqM1DwchFRjRD",
+  "operatorQuorum": {
+    "required": 3,
+    "total": 5,
+    "independentOperators": 1
+  },
+  "statusUrl": "https://solanaclassic.io/api/bridge/status",
+  "calibration": {
+    "backingSOLC": "31",
+    "roundTripSOLC": "0.01",
+    "signatures": {
+      "backing": "2yQxpH3nUKKHzDghsDqRAyFVzFXp9A8aqeeVS89vStBDDvQgYiBGnwbktS9Dfer6JZo3oR7gmypimFbymQ7wuPXg",
+      "bootstrap": "P8Kph8GPAACTqG869fx8PcF5A2QmQSHkwq1AYdEQsaZZLZk85QF6JNeDUNzVE94N5nF13R7wabH9tYheNMRVEqn",
+      "deposit": "dxrPvB5Nf1nxJrgGehmsXuroWPJdWd5MbSNTJH9At2vmDU3eocgd5N9s5R2ABXVobhMa9iruNHh2kF3esrBb6tv",
+      "release": "Hp1ZxMKcoKXsQSKfWDSyDAic2JF1a9FUAVVViN622BYsNs7megZuRjjUMchXuzHKTz9Ng83fLeRz5UibD7muZDo",
+      "return": "2HpcEcbW5yWe3dw8ubRMxifCmUWm4Qax35dVRfCtkNw4ujZ8CtYGTGD9UApSAzrG6DnPGhCEc2TnBKJDRcbZyTag",
+      "unlock": "4YfMYkxvn3YSvXncB1EoCd4fg3UA6ZNg3tqMHSRfgB96WxV52YkWtYUyG3EGcjsyiXYcLKT1nyUXJEPWmsXGk4y5"
+    },
+    "finalizedSlots": {
+      "backing": 484016559,
+      "bootstrap": 1825,
+      "deposit": 484016641,
+      "release": 1876,
+      "return": 1917,
+      "unlock": 484016791
+    }
+  },
+  "capacityUpgrade": {
+    "inboundMaxSOLC": "20000000",
+    "inboundDailySOLC": "100000000",
+    "returnMaxSOLC": "1000000",
+    "returnDailySOLC": "10000000",
+    "reset": "00:00 UTC",
+    "solana": {
+      "programDataSha256": "8b7094bb97fb32535238b498e83cd77e2addabeebd4ac7d089e2e6fbb682b202",
+      "upgradeSlot": 484152555,
+      "upgradeSignature": "3DgKtMws57ATwUGyA77pcEqJ6JawAcpRWUaQsnnropRn39ofugpL7Haydi4ymwe1wkFLiKvFAbom2Q5DgxGE3krg",
+      "migrationSlot": 484152676,
+      "migrationSignature": "2NwoPbJb74knTyTz5ixejMUaKMd5rUnDKtRFrjpTCizhpBSDMf6QGDLNuxT4LkJjG65JTLMsRx21dAnPcL18u7sB"
+    },
+    "classic": {
+      "programDataSha256": "cfb71270173771fffcbcaf0e35863dbb214b80b46846752f22c2607210f9a4eb",
+      "upgradeSlot": 74725,
+      "upgradeSignature": "4wZBxBJFvsKWytGZhP1uLpJH82xxW7FJebfaXFN8BCZzQcBeFGLJtqanbtJwuzp751cuuMqaDjkJWCZUW22FWfbp",
+      "migrationSlot": 74792,
+      "migrationSignature": "4fvnbt3nVgog7UW6fVeYPAtm37eritPAt4MFWdp7BYGbPgc2cdshwuJpBpwdBmpBt1ET8N7BXCCUa5odeUACwNvF"
+    }
+  }
+}

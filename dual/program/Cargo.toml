@@ -1,0 +1,23 @@
+[package]
+name = "classic-paired-markets"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+solana-program = "=3.0.0"
+solana-sdk-ids = "=3.1.0"
+solana-system-interface = { version = "=2.0.0", features = ["bincode"] }
+spl-token-2022 = { package = "spl-token-2022-interface", version = "=2.1.0" }
+borsh = { version = "=1.6.0", features = ["derive"] }
+
+[profile.release]
+overflow-checks = true
+opt-level = "s"
+lto = "fat"
+codegen-units = 1
+
+[workspace]
